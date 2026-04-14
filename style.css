@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    background: linear-gradient(to right, #152720, #1F392F);
+    color: white;
+    padding: 15px;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logoeeep {
+    width: 10%;
+}
+
+.textoescola{
+    max-width: 90%;
+    margin: 20px auto;
+    padding: 1px 1px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #EF843C;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #EF843C;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+main {
+    padding: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.imgescola {
+    height: 750px;
+    object-fit: cover;
+}
+
+.imagemescola {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.gestao {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+
+article {
+    background-color: #f1f5f9;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.Sobre {
+    padding: 30px 0;
+    text-align: center;
+    background: #f1f5f9;
+}
+
+.Cursos {
+    background: #f1f5f9;
+    padding: 80px;
+}
+
+.grid-servicos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.Conquistas {
+    padding: 5px;
+    text-align: center;
+}
+
+.grid-conquistas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cards {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.cards:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.ouroeducacional,
+.consciencianegra,
+.eplucia4anos {
+    width: 90%;
+}
+
+.Contato {
+    padding: 30px;
+    text-align: center;
+}
+
+ul,
+ol {
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+footer {
+    background-color: #1F392F;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
